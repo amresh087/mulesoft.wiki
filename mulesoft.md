@@ -128,6 +128,5 @@ API Manager | Manage APIs
 Access Management | Security & permissions
 
 
-
-<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/5d47e8bb-4b29-4620-8f7c-b46c47c6b4d1" />
+<img width="1389" height="714" alt="Screenshot 2026-05-23 at 10 29 17 AM" src="https://github.com/user-attachments/assets/5b0f33d6-2f4f-4e13-9c3f-236fff685779" />
 
