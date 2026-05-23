@@ -99,3 +99,5 @@ Reason:
                  country:
                    type: string
                    minLength: 2
+
+## Let us used in Design API section
