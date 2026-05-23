@@ -206,6 +206,9 @@ Access Management | Security & permissions
         /oneMoreHealth:
           type:
             healthcheck
+
+
+### Resource is on resource level
     
 
     
