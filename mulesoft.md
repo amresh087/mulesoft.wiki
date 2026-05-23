@@ -99,5 +99,21 @@ Process APIs:
 * Filtering
 * Orchestration
 
+## Experience APIs
+
+Book Flight API
+     Customer → Book Flight API
+
+Internally calls:
+
+       Process Payment API
+       Notification API
+       Itinerary Status API
+
+Provides:
+
+    Flight status
+    Notifications
+
 
 
