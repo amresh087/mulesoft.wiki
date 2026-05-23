@@ -71,6 +71,18 @@ Examples of backend systems:
 * Jira
 * NetSuite
 
+### Characteristics
+* Access raw data
+* Contain sensitive information
+* Usually private
+* Not exposed publicly
+
+Example
+
+If an API directly connects to Salesforce:
+
+      Customer API → Salesforce
+      Then it is called a System AP
 
 
 
