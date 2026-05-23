@@ -138,3 +138,81 @@ Access Management | Security & permissions
 # Design Center
 
 <img width="1246" height="500" alt="Screenshot 2026-05-23 at 3 33 56 PM" src="https://github.com/user-attachments/assets/4865c6fc-b909-4af3-9581-2be253eb3457" />
+
+
+        #%RAML 1.0
+        title: bank-sys-api
+
+
+        resourceTypes:
+          healthcheck:
+            get:
+              description: Get <<resourcePathName | !uppercase >>
+
+              responses:
+                200:
+                  body:
+                    application/json:
+                      example:
+                        {
+                          "time": "8:32am",
+                          "health": "OK"
+                        }
+
+  
+
+        /getAccountSummary:
+          description: "get account deatils"
+          get:
+            queryParameters:
+              accountNumber:
+                type: number
+            responses:
+              200:
+                body:
+                  application/json:
+                    example:
+                      {
+                        "BankAccountNumber": "12334",
+                        "Name": "Amresh",
+                        "country": "India"
+                      }
+        /createAccount:
+          description: "it is for create account" 
+          post:
+            queryParameters:
+              branchCode:
+                type: number
+            body:
+              application/json:
+                example:
+                  {
+                    "name": "Amresh",
+                    "DOB" : "05/02/1987"
+                  }
+            responses:
+                    201:
+                            body:
+                              application/json:
+                                example:
+                                  {
+                                    "message" : "Account is create successfull"
+                                  }
+
+        /health:
+          type:
+            healthcheck
+
+        /oneMoreHealth:
+          type:
+            healthcheck
+    
+
+    
+      
+                             
+
+      
+
+      
+
