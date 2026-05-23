@@ -21,6 +21,20 @@ It helps organizations:
 * Secure APIs
 * Deploy integrations
 
+
+## Connect Different Systems
+
+Large enterprises like Levi’s have many systems:
+
+* SAP ERP
+* Salesforce CRM
+* Warehouse systems
+* E-commerce platforms
+* POS (Point of Sale)
+* Payment gateways
+* Logistics systems
+* Mobile apps
+
 ## Since You Are Java Developer
 
 Java World | MuleSoft World
