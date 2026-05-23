@@ -117,3 +117,16 @@ Provides:
 
 
 
+Component | Purpose
+--        |  --
+Design Center | Design APIs
+Anypoint Studio | Develop APIs
+Code Builder | Browser-based development
+Exchange | Store & publish APIs
+Runtime Manager | Deploy APIs
+API Manager | Manage APIs
+Access Management | Security & permissions
+
+
+
+
