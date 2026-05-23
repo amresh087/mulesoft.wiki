@@ -46,6 +46,31 @@ REST Controller | HTTP Listener
 DTO Mapping | DataWeave
 
 
+## What is API-Led Connectivity?
+
+API-led Connectivity is an architectural approach introduced by MuleSoft.
+
+It organizes APIs into structured layers:
+
+     1. System APIs
+     2. Process APIs
+     3. Experience APIs
+
+## System APIs
+
+System APIs directly connect to backend systems.
+
+Examples of backend systems:
+
+* Salesforce
+* SAP
+* Oracle Database
+* MySQL
+* AWS
+* External APIs
+* Jira
+* NetSuite
+
 
 
 
