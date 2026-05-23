@@ -132,3 +132,4 @@ Access Management | Security & permissions
 <img width="900" height="500" alt="Screenshot 2026-05-23 at 10 32 46 AM" src="https://github.com/user-attachments/assets/1b4b1782-4a14-418e-8848-bbb362059cf7" />
 
 
+<img width="900" height="344" alt="Screenshot 2026-05-23 at 12 27 29 PM" src="https://github.com/user-attachments/assets/173ce140-cc52-4d6d-b84c-21e80cf3f08e" />
