@@ -40,3 +40,62 @@
              }
            ]
          }
+
+### Example Invalid Payload
+
+         {
+           "accountNumber": "ABC",
+           "address": [
+             {
+               "type": 123,
+               "country": true
+             }
+           ]
+         }
+
+Reason:
+
+* accountNumber must be number
+* type must be string
+* country must be string
+
+### Optional Field
+
+    city?:
+
+? means:
+
+* Optional field
+* Not mandatory
+
+## Better Version With Validation Rules
+
+         #%RAML 1.0 DataType
+         type: object
+
+         properties:
+           accountNumber:
+             type: number
+             required: true
+             minimum: 1
+
+           address:
+             type: array
+             required: true
+             minItems: 1
+
+             items:
+               type: object
+
+               properties:
+                 type:
+                   type: string
+                   enum: [Home, Office]
+
+                 city?:
+                   type: string
+                   minLength: 2
+
+                 country:
+                   type: string
+                   minLength: 2
