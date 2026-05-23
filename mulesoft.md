@@ -21,3 +21,16 @@ Maven | Maven
 REST Controller | HTTP Listener
 DTO Mapping | DataWeave
 
+
+## What is MuleSoft?
+
+MuleSoft is an Integration Platform and API Management Platform.
+
+It helps organizations:
+
+* Connect applications
+* Exchange data
+* Manage APIs
+* Secure APIs
+* Deploy integrations
+
