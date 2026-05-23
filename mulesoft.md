@@ -137,4 +137,4 @@ Access Management | Security & permissions
 
 # Design Center
 
-<img width="1246" height="723" alt="Screenshot 2026-05-23 at 3 33 56 PM" src="https://github.com/user-attachments/assets/4865c6fc-b909-4af3-9581-2be253eb3457" />
+<img width="1246" height="500" alt="Screenshot 2026-05-23 at 3 33 56 PM" src="https://github.com/user-attachments/assets/4865c6fc-b909-4af3-9581-2be253eb3457" />
