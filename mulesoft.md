@@ -82,7 +82,22 @@ Example
 If an API directly connects to Salesforce:
 
       Customer API → Salesforce
-      Then it is called a System AP
+      Then it is called a System API
+
+## Process APIs
+
+
+Process APIs:
+
+* Combine multiple System APIs
+* Perform transformations
+* Execute business logic
+* Responsibilities
+* Data aggregation
+* Transformation
+* Routing
+* Filtering
+* Orchestration
 
 
 
