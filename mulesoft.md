@@ -208,7 +208,97 @@ Access Management | Security & permissions
             healthcheck
 
 
-### Resource is on resource level
+## Design center
+
+        #%RAML 1.0
+        title: bank-system-api
+
+         # defind resource so that we can resuase. It is used in resource level
+        resourceTypes:
+          healthcheck:
+            get:
+              description: Get <<resourcePathName | !uppercase >>
+              responses:
+                200:
+                  body:
+                    application/json:
+                      example:
+                        {
+                          "time": "8:32am",
+                          "health": "OK"
+                        }
+
+        /getAccountSummary:
+          description: "get account deatils"
+          get:
+            queryParameters:
+              accountNumber:
+                type: number
+            is:
+                  - {typeOfVerification: {typeOfOtp : "mobileOtp"} }  
+            responses:
+              200:
+                body:
+                  application/json:
+                    example:
+                      {
+                        "BankAccountNumber": "12334",
+                        "Name": "Amresh",
+                        "country": "India"
+                      }
+        /createAccount:
+          description: "it is for create account" 
+          post:
+            queryParameters:
+              branchCode:
+                type: number
+            is:
+                  - {typeOfVerification: {typeOfOtp : "emailOtp"} }  
+        
+            body:
+              application/json:
+                example:
+                  {
+                    "name": "Amresh",
+                    "DOB" : "05/02/1987"
+                  }
+            responses:
+                    201:
+                            body:
+                              application/json:
+                                example:
+                                  {
+                                    "message" : "Account is create successfull"
+                                  }
+
+        /health:
+          type:
+            healthcheck
+
+        /oneMoreHealth:
+          type:
+            healthcheck
+
+        # defind traits which is used in method level for common use like opt is use in some api
+        # then we will use
+        traits:
+          typeOfVerification:
+            queryParameters:
+              usernmae: string
+              password: string
+              <<typeOfOtp>> : string
+    
+
+    
+
+    
+      
+                             
+
+      
+
+      
+
     
 
     
