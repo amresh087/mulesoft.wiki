@@ -208,7 +208,7 @@ Access Management | Security & permissions
             healthcheck
 
 
-## Design center
+## Design center with resourceTypes and traits
 
         #%RAML 1.0
         title: bank-system-api
