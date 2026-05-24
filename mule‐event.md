@@ -26,4 +26,6 @@ mule-event
 
 # Connector
 
+In mulesoft, we have lot of connector like saleforce connector, Database connector, Listiner connector ...etc
+
 <img width="700" height="300" alt="Screenshot 2026-05-24 at 9 05 46 AM" src="https://github.com/user-attachments/assets/27c147ec-21bb-4778-946d-eb73606cf8d4" />
